@@ -1,6 +1,6 @@
 <template>
   <div class="text-red-500 ml-6 ms-10 mt-10">{{ $t("Home") }}</div>
-  <button @click="toggleLanguage(store.rtlClass === 'rtl' ? 'en' : 'ae')">
+  <button @click="toggleLanguage(store.rtlClass === 'rtl' ? 'en' : 'ar')">
     lang
   </button>
 </template>
@@ -8,10 +8,10 @@
 import { useAppStore } from "@/stores";
 const store = useAppStore();
 const toggleLanguage = (item) => {
-  if (item === "ae") {
-    store.locale = "ae";
+  if (item === "ar") {
+    store.locale = "ar";
     store.rtlClass = "rtl";
-    store.toggleLocale("ae");
+    store.toggleLocale("ar");
     console.log(store);
   } else {
     store.locale = "en";

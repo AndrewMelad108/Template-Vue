@@ -6,7 +6,7 @@ export const useAppStore = defineStore("app", {
     locale: "en",
     rtlClass: "ltr",
     languageList: [
-      { code: "ae", name: "Arabic" },
+      { code: "ar", name: "Arabic" },
       { code: "en", name: "English" },
     ],
   }),
@@ -24,7 +24,7 @@ export const useAppStore = defineStore("app", {
       i18n.global.locale = payload; // Corrected line
       localStorage.setItem("i18n_locale", payload);
       this.locale = payload;
-      if (this.locale?.toLowerCase() === "ae") {
+      if (this.locale?.toLowerCase() === "ar") {
         this.toggleRTL("rtl");
       } else {
         this.toggleRTL("ltr");
