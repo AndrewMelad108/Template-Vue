@@ -11,6 +11,7 @@
     "type-check": "vue-tsc --build --force"
   },
   "dependencies": {
+    "material-icons": "^1.13.12",
     "pinia": "^2.1.7",
     "postcss-rtl": "^2.0.0",
     "save-dev": "^0.0.1-security",
