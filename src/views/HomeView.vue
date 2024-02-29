@@ -1,2 +1,2 @@
-<template>home</template>
+<template>{{ $t("Home") }}</template>
 <script setup></script>

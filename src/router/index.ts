@@ -24,5 +24,16 @@ const router = createRouter({
     },
   ],
 });
-
+router.beforeEach((from, to, next) => {
+  if (from.path === "/") {
+    next({
+      name: "home",
+      params: {
+        lang: "ar",
+      },
+    });
+  } else {
+    next();
+  }
+});
 export default router;
